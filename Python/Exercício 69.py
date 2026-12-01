@@ -16,5 +16,5 @@ while True:
     if escolha == 'N':
         break
 print(f'Foram cadastradas {contidade} pessoa(s) com mais de 18 anos.')
-print(f'Foram cadastrados {contmasc} pessoa(s) do sexo masculino.')
+print(f'Foram cadastradas {contmasc} pessoa(s) do sexo masculino.')
 print(f'Foram cadastradas {contfemidade} pessoa(s) do sexo feminino com menos de 20 anos.')
