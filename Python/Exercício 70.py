@@ -13,7 +13,7 @@ while True:
         else:
             lista += ', ' + produto
     soma += valor
-    escolha = str(input('Deseja continuar cadastrando? [S/N] ')).strip().upper()[0]
+    escolha = ' '
     while escolha not in 'SN':
         escolha = str(input('Deseja continuar cadastrando? [S/N] ')).strip().upper()[0]
     if escolha == 'N':
