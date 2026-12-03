@@ -1,8 +1,12 @@
-soma = 0
-lista = ''
+soma = menor = cont = 0
+lista = maisbarato = ''
 while True:
     produto = str(input('Produto: '))
     valor = float(input('R$ '))
+    cont += 1
+    if cont == 1 or valor < menor:
+        menor = valor
+        maisbarato = produto
     if valor > 1000:
         if lista == '':
             lista = produto
@@ -15,4 +19,8 @@ while True:
     if escolha == 'N':
         break
 print(f'O valor total é de R$ {soma:.2f}')
-print(f'Produtos que custam mais de R$ 1.000: {lista}')
+if lista == '':
+    print('Nenhum produto cadastrado custa mais de R$ 1.000')
+else:
+    print(f'Produtos que custam mais de R$ 1.000: {lista}.')
+print(f'O produto mais barato foi: {maisbarato}.')
