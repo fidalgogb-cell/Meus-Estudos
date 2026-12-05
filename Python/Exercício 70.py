@@ -1,4 +1,4 @@
-soma = menor = cont = 0
+soma = menor = cont = contmil = 0
 lista = maisbarato = ''
 while True:
     produto = str(input('Produto: '))
@@ -8,6 +8,7 @@ while True:
         menor = valor
         maisbarato = produto
     if valor > 1000:
+        contmil += 1
         if lista == '':
             lista = produto
         else:
@@ -18,9 +19,9 @@ while True:
         escolha = str(input('Deseja continuar cadastrando? [S/N] ')).strip().upper()[0]
     if escolha == 'N':
         break
-print(f'O valor total é de R$ {soma:.2f}')
+print(f'O valor total da compra é de R$ {soma:.2f}')
 if lista == '':
     print('Nenhum produto cadastrado custa mais de R$ 1.000')
 else:
-    print(f'Produtos que custam mais de R$ 1.000: {lista}.')
-print(f'O produto mais barato foi: {maisbarato}.')
+    print(f'{contmil} produto(s) custa(m) mais de R$ 1.000: {lista}.')
+print(f'O produto mais barato foi: {maisbarato}, que custou R$ {menor:.2f}')
