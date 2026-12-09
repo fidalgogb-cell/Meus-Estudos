@@ -1,4 +1,6 @@
-r = float(input('Digite um valor em R$ '))
-# 1 dólar equivale a 3.27 reais
-d = r / 5.13
-print('R$ {} equivalem a {}{:.2f} dólares{}.'.format(r, '\033[1;34m', d, '\033[m'))
+amarelo = '\033[1;33m'
+limpa = '\033[m'
+real = float(input('Digite um valor em R$ '))
+# 1 dólar equivale a 5.69 reais
+dolar = real / 5.69
+print(f'R$ {real} → US$ {amarelo}{dolar:.2f}{limpa}.')

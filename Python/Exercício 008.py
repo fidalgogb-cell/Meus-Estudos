@@ -1,7 +1,8 @@
+amarelo = '\033[1;33m'
+limpa = '\033[m'
 x = float(input('Digite um valor em metros: '))
-a = x * 100
-b = x * 1000
-c = x / 1000
-print('O valor de {} metros equivale a {}{:.0f}{} centímetros, {}{:.0f}{} milímetros'.format(x,'\033[1;34m', a, '\033[m', '\033[1;34m', b, '\033[m'),end= ' ')
-# {:.0f} mostra como se fosse um número inteiro
-print('e {}{:.0f}{} kilômetros.'.format('\033[1;34m', c, ' \033[m'))
+cm = x * 100
+mm = x * 1000
+km = x / 1000
+print(f'O valor de {x} em metros equivale a {amarelo}{cm}{limpa} em centímetros, {amarelo}{mm}{limpa} em milímetros', end=' ')
+print(f'e {amarelo}{km}{limpa} em quilômetros.')
