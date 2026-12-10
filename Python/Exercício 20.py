@@ -1,8 +1,10 @@
+roxo = '\033[1;35m'
+limpa = '\033[m'
 from random import shuffle
-a = input('Digite o primeiro nome: ')
-b = input('Digite o segundo nome: ')
-c = input('Digite o terceiro nome: ')
-d = input('Digite o quarto nome: ')
-lista = [a,b,c,d]
+nome1 = input('Digite o 1º nome: ')
+nome2 = input('Digite o 2º nome: ')
+nome3= input('Digite o 3º nome: ')
+nome4 = input('Digite o 4º nome: ')
+lista = [nome1, nome2, nome3, nome4]
 shuffle(lista)
-print('A ordem de apresentação será {}{}{}.'.format ('\033[1;35m', lista, '\033[m'))
+print(f'A ordem de apresentação será: {roxo}{lista}{limpa}.')

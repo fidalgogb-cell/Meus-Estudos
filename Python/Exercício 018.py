@@ -1,4 +1,7 @@
+roxo = '\033[1;35m'
+limpa = '\033[m'
 from math import radians, sin, cos, tan
-x = int(input('Digite um ângulo em graus: '))
-r = radians(x)
-print('O seno é {}{:.2f}{}, o cosseno é {}{:.2f}{} e a tangente é {}{:.2f}{}.'.format('\033[1;35m', sin(r), '\033[m', '\033[1;35m', cos(r), '\033[m', '\033[1;35m', tan(r), '\033[m'))
+angulo = int(input('Digite um ângulo em graus: '))
+r = radians(angulo)
+print(f'O seno vale {roxo}{sin(r):.2f}{limpa}, o cosseno vale {roxo}{cos(r):.2f}{limpa}', end=' ')
+print(f'e a tangente vale {roxo}{tan(r):.2f}{limpa}.')
