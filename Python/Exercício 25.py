@@ -1,2 +1,4 @@
-nome = str(input('Digite seu nome completo: ')).strip().upper()
-print('Seu nome contém SILVA? {}{}{}'.format('\033[1;36m', 'SILVA' in nome, '\033[m'))
+cyan = '\033[1;36m'
+limpa = '\033[m'
+nome = str(input('Digite o seu nome completo: ')).strip().upper()
+print(f'Seu nome contém SILVA? {cyan}{'SILVA' in nome}{limpa}.')
