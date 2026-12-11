@@ -1,12 +1,15 @@
+vermelho = '\033[1;31m'
+verde = '\033[1;32m'
+limpa = '\033[m'
 from random import randint
 from time import sleep
-x = randint(1,5)
+pc = randint(1,5)
 print('Vou pensar em um número entre 1 e 5...Tente adivinhar...')
-y = int(input('Em qual número eu pensei? '))
+jogador = int(input('Em qual número eu pensei? '))
 print('PROCESSANDO...')
 sleep(2)
-if x==y:
-    print('{}Você acertou!{}'.format('\033[1;32m', '\033[m'))
+if pc==jogador:
+    print(f'{verde}Você acertou!')
 else:
-    print('{}Você errou!{} Eu tinha pensado no número {}...'.format('\033[1;31m','\033[m', x))
+    print(f'{vermelho}Você errou!{limpa} Eu tinha pensado no número {pc}...')
 print('Fim de jogo!')

@@ -1,4 +1,6 @@
+vermelho = '\033[1;31m'
+limpa = '\033[m'
 frase = str(input('Digite uma frase: ')).strip().upper()
-print('A letra {}A{} aparece {}{}{} vezes nessa frase.'.format('\033[1;31m', '\033[m', '\033[1;36m', frase.count('A'), '\033[m'))
-print('A primeira letra {}A{} aparece na posição {}{}{}.'.format('\033[1;31m', '\033[m', '\033[1;36m', frase.find('A')+1, '\033[m'))
-print('A última letra {}A{} aparece na posição {}{}{}.'.format('\033[1;31m', '\033[m', '\033[1;36m', frase.rfind('A')+1, '\033[m'))
+print(f'A letra {vermelho}A{limpa} aparece {vermelho}{frase.count('A')} vezes{limpa} nessa frase.')
+print(f'A primeira letra {vermelho}A{limpa} aparece na posição {vermelho}{frase.find('A')+1}{limpa}.')
+print(f'A última letra {vermelho}A{limpa} aparece na posição {vermelho}{frase.rfind('A')+1}{limpa}.')

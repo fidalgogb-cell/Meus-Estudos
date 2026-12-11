@@ -1,6 +1,8 @@
-n = int(input('Digite um número qualquer: '))
-resultado = n % 2
+vermelho = '\033[1;31m'
+limpa = '\033[m'
+num = int(input('Digite um número qualquer: '))
+resultado = num % 2
 if resultado == 0:
-    print('O número {}{}{} é par.'.format('\033[1;33m', n, '\033[m'))
+    print(f'O número {vermelho}{num}{limpa} é {vermelho}par{limpa}.')
 else:
-    print('O número {}{}{} é ímpar.'.format('\033[1;33m', n, '\033[m'))
+    print(f'O número {vermelho}{num}{limpa} é {vermelho}ímpar{limpa}.')
