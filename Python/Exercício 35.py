@@ -1,7 +1,10 @@
-r1 = float(input('Primeiro segmento: '))
-r2 = float(input('Segundo segmento: '))
-r3 = float(input('Terceiro segmento: '))
-if r1 < r2 + r3 and r2 < r1 + r3 and r3 < r1 + r2:
-    print('{}É possivel formar um triângulo.{}'.format('\033[1;32m', '\033[m'))
+vermelho = '\033[0;31m'
+verde = '\033[1;32m'
+limpa = '\033[m'
+segmento1 = float(input('1º segmento: '))
+segmento2 = float(input('2º segmento: '))
+segmento3 = float(input('3º segmento: '))
+if segmento1 < segmento2 + segmento3 and segmento2 < segmento1 + segmento3 and segmento3 < segmento1 + segmento2:
+    print(f'{verde}É possivel formar um triângulo.')
 else:
-    print('{}Não é possivel formar um triângulo.{}'.format('\033[1;31m', '\033[m'))
+    print(f'{vermelho}Não é possivel formar um triângulo.')

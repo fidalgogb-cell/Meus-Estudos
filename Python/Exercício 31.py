@@ -1,7 +1,9 @@
-x = float(input('Qual é a distância da viagem em km? '))
-if x <= 200:
-    valor = x * 0.50
+verde = '\033[1;32m'
+limpa = '\033[m'
+distancia = float(input('Qual é a distância em quilômetros? '))
+if distancia <= 200:
+    valor = distancia * 0.50
 else:
-    valor = x * 0.45
-# valor = x * 0.50 if x <= 200 else x * 0.45
-print('O valor da passagem será de {}R$ {:.2f}{}.'.format('\033[1;35m', valor, '\033[m'))
+    valor = distancia * 0.45
+# valor = distancia * 0.50 if distancia <= 200 else distancia * 0.45
+print(f'O valor da passagem será: {verde}R$ {valor:.2f}{limpa}.')

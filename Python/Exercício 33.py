@@ -1,15 +1,17 @@
-a = int(input('Digite o primeiro número: '))
-b = int(input('Digite o segundo número: '))
-c = int(input('Digite o terceiro número: '))
+verde = '\033[1;32m'
+limpa = '\033[m'
+a = int(input('Digite o 1º número: '))
+b = int(input('Digite o 2º número: '))
+c = int(input('Digite o 3º número: '))
 menor = a
-if b<a and b<c:
+if b < a and b < c:
     menor = b
 if c < a and c < b:
     menor = c
-print('{}{}{} é o menor valor.'.format('\033[1;36m', menor, '\033[m'))
+print(f'{verde}{menor}{limpa} é o menor valor.')
 maior = a
 if b > a and b > c:
     maior = b
 if c > a and c > b:
     maior = c
-print('{}{}{} é o maior valor.'.format('\033[1;33m', maior, '\033[m'))
+print(f'{verde}{maior}{limpa} é o maior valor.')
