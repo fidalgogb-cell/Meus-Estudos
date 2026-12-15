@@ -1,10 +1,14 @@
-nota1 = float(input('Digite a primeira nota: '))
-nota2 = float(input('Digite a segunda nota: '))
+vermelho = '\033[0;31m'
+verde = '\033[1;32m'
+amarelo = '\033[1;33m'
+limpa = '\033[m'
+nota1 = float(input('Digite a 1º nota: '))
+nota2 = float(input('Digite a 2º nota: '))
 media = (nota1 + nota2) / 2
-print('A média do(a) aluno(a) foi {:.1f}'.format(media))
+print(f'A média da(o) aluna(o) foi {amarelo}{media:.1f}{limpa}.')
 if media < 5:
-    print('Aluno(a) reprovado(a)!')
+    print(f'{vermelho}Aluna(o) reprovada(o)!')
 elif 5 <= media <= 6.9:
-    print('Aluno(a) em recuperação!')
+    print(f'{amarelo}Aluna(o) em recuperação!')
 else:
-    print('Aluno(a) aprovado(a)!')
+    print(f'{verde}Aluna(o) aprovada(o)!')
