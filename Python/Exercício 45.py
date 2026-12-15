@@ -1,3 +1,5 @@
+azul = '\033[1;34m'
+limpa = '\033[m'
 from random import randint
 from time import sleep
 itens = ('pedra', 'papel', 'tesoura')

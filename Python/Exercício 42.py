@@ -1,14 +1,17 @@
-r1 = float(input('Primeiro segmento: '))
-r2 = float(input('Segundo segmento: '))
-r3 = float(input('Terceiro segmento: '))
-if r1 < r2 + r3 and r2 < r1 + r3 and r3 < r1 + r2:
+vermelho = '\033[1;31m'
+azul = '\033[1;34m'
+limpa = '\033[m'
+segmento1 = float(input('1º segmento: '))
+segmento2 = float(input('2º segmento: '))
+segmento3 = float(input('3º segmento: '))
+if segmento1 < segmento2 + segmento3 and segmento2 < segmento1 + segmento3 and segmento3 < segmento1 + segmento2:
     print('É possivel formar um triângulo', end=' ')
-    if r1 == r2 == r3:
-        print('equilátero: todos os lados são iguais.')
-    elif r1 == r2 or r1 == r3 or r2 == r3:
-        print('isósceles: dois lados são iguais.')
+    if segmento1 == segmento2 == segmento3:
+        print(f'{azul}equilátero{limpa}: todos os lados são iguais.')
+    elif segmento1 == segmento2 or segmento1 == segmento3 or segmento2 == segmento3:
+        print(f'{azul}isósceles{limpa}: dois lados são iguais.')
     else:
-    # elif r1 != r2 != r3 != r1:
-        print('escaleno: todos os lados são diferentes.')
+    # elif segmento1 != segmento2 != segmento3 != segmento1:
+        print(f'{azul}escaleno{limpa}: todos os lados são diferentes.')
 else:
-    print('Não é possivel formar um triângulo.')
+    print(f'{vermelho}Não é possivel formar um triângulo.')
