@@ -1,14 +1,20 @@
+vermelho = '\033[1;31m'
+verde = '\033[1;32m'
+amarelo = '\033[1;33m'
+azul = '\033[1;34m'
+limpa = '\033[m'
 num = int(input('Digite um número inteiro: '))
 total = 0
 for c in range(1, num + 1):
     if num % c == 0:
-        print('{}{}'.format('\033[34m', c), end=' ')
+        print(f'{amarelo}{c}{limpa}', end=' ')
         total += 1
     else:
-        print('{}{}'.format('\033[m', c), end=' ')
+        print(f'{amarelo}{c}{limpa}', end=' ')
 print()
-print('{}O número {} foi divisível em {} ocorrência(s).'.format('\033[m', num, total))
+# print() pula para a linha de baixo
+print(f'O número {azul}{num}{limpa} foi divisível em {azul}{total}{limpa} ocorrência(s).')
 if total == 2:
-    print('E por isso é um número primo!')
+    print(f'{verde}E por isso é um número primo!')
 else:
-    print('E por isso não é um número primo!')
+    print(f'{vermelho}E por isso não é um número primo!')
