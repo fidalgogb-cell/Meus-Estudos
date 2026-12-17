@@ -1,3 +1,7 @@
+vermelho = '\033[1;31m'
+verde = '\033[1;32m'
+azul = '\033[1;34m'
+limpa = '\033[m'
 from time import sleep
 x = int(input('Digite um valor: '))
 y = int(input('Digite outro valor: '))
@@ -12,25 +16,25 @@ while escolha != 5:
     escolha = int(input('Escolha uma das opções: '))
     if escolha == 1:
         somar = x + y
-        print('{} + {} = {}'.format(x, y, somar))
+        print(f'{azul}{x} + {y} = {somar}{limpa}')
     elif escolha == 2:
         multiplicar = x * y
-        print('{} x {} = {}'.format(x, y, multiplicar))
+        print(f'{azul}{x} x {y} = {multiplicar}{limpa}')
     elif escolha == 3:
         if x > y:
             maior = x
-            print('{} > {}'.format(x, y))
+            print(f'{azul}{x} > {y}{limpa}')
         elif y > x:
             maior = y
-            print('{} > {}'.format(y, x))
+            print(f'{azul}{y} > {x}{limpa}')
         else:
-            print('{} = {}'.format(x, y))
+            print(f'{azul}{x} = {y}{limpa}')
     elif escolha == 4:
         x = int(input('Digite um valor: '))
         y = int(input('Digite outro valor: '))
     elif escolha == 5:
-        print('Finalizando...')
+        print(f'{azul}Finalizando...{limpa}')
         sleep(2)
     else:
-        print('Opção inválida! Tente novamente!')
-print('Volte sempre!')
+        print(f'{vermelho}Opção inválida! Tente novamente!{limpa}')
+print(f'{verde}Volte sempre!')

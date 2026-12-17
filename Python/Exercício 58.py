@@ -1,3 +1,6 @@
+verde = '\033[1;32m'
+amarelo = '\033[1;33m'
+limpa = '\033[m'
 from random import randint
 x = randint(0,10)
 print('Vou pensar em um número entre 0 e 10...Tente adivinhar...')
@@ -10,7 +13,7 @@ while not acertou:
         acertou = True
     else:
         if y < x:
-            print('Mais... Tente novamente!')
+            print(f'{amarelo}Mais... Tente novamente!{limpa}')
         elif y > x:
-            print('Menos... Tente novamente!')
-print('Você acertou com {} tentativa(s)!'.format(contador))
+            print(f'{amarelo}Menos... Tente novamente!{limpa}')
+print(f'{verde}Você acertou com {contador} tentativa(s)!')
